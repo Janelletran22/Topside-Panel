@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "My Components") (type "KiCad") (uri "${KIPRJMOD}/My Components.pretty") (options "") (descr ""))
+)
